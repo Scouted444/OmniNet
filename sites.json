@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-13",
+  "sites": [
+    {
+      "address": "start.omni",
+      "title": "Make a Site",
+      "description": "How to put your own site on OmniNet",
+      "icon": "EDIT",
+      "group": "OmniNet"
+    },
+    {
+      "address": "motorworks.app",
+      "title": "Motorworks",
+      "description": "Cars, radio and CDs for Minecraft",
+      "icon": "MAP",
+      "group": "OmniNet"
+    },
+    {
+      "address": "thegreatwiki.official",
+      "title": "The Great Wiki",
+      "description": "",
+      "icon": "BOOK_OPEN",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "submit.official",
+      "title": "Submit Website",
+      "description": "",
+      "icon": "EDIT",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "endermail.official",
+      "title": "Endermail",
+      "description": "",
+      "icon": "MAIL",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "mine.craft",
+      "title": "Mine.craft",
+      "description": "",
+      "icon": "SHOP",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "supermarioworld.craft",
+      "title": "Super Mario World",
+      "description": "",
+      "icon": "GAME_CONTROLLER",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "craysadventure.craft",
+      "title": "Adventora de Creya",
+      "description": "",
+      "icon": "MAP",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "minenews.web",
+      "title": "MineNews",
+      "description": "",
+      "icon": "INFO",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "potion.wiki",
+      "title": "PotionWiki",
+      "description": "",
+      "icon": "LIGHT_BULB_ON",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "modelcreator.app",
+      "title": "Model Creator",
+      "description": "",
+      "icon": "WRENCH",
+      "group": "Classic GitWeb"
+    },
+    {
+      "address": "websites.test",
+      "title": "Test Index",
+      "description": "",
+      "icon": "CONTACTS",
+      "group": "Classic GitWeb"
+    }
+  ]
+}

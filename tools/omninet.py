@@ -251,6 +251,13 @@ def build(site_list):
     files[os.path.join("official", "welcome", "websites", "index")] = "\n".join(d)
     files[os.path.join("official", "index", "index")] = "#redirect\nurl=welcome.official/websites\n"
 
+    # ---- sites.json: the same list for apps (the OmniNet mod's Explorer reads it)
+    listing = {"updated": now,
+               "sites": [{"address": s["address"], "title": s["title"], "description": s["description"], "icon": s["icon"],
+                          "group": "OmniNet"} for s in site_list]
+               + [{"address": a, "title": t, "description": "", "icon": i, "group": "Classic GitWeb"} for a, (t, i) in CLASSIC.items()]}
+    files["sites.json"] = json.dumps(listing, indent=2) + "\n"
+
     return files
 
 
