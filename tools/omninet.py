@@ -98,7 +98,7 @@ def all_pages():
         if rel == ".":
             continue
         top = rel.split(os.sep)[0]
-        if top.startswith((".", "_")) or top in ("tools", "docs"):
+        if top.startswith((".", "_")) or top in ("tools", "docs", "mod"):
             dirnames[:] = []
             continue
         if "index" in filenames and rel.count(os.sep) >= 1:
@@ -183,7 +183,7 @@ def sites():
     out = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         rel = os.path.relpath(dirpath, ROOT)
-        if rel.split(os.sep)[0].startswith((".", "_")) or "site.json" not in filenames or rel.count(os.sep) != 1:
+        if rel.split(os.sep)[0].startswith((".", "_")) or rel.split(os.sep)[0] in ("tools", "docs", "mod") or "site.json" not in filenames or rel.count(os.sep) != 1:
             continue
         where = rel.replace(os.sep, "/") + "/site.json"
         try:

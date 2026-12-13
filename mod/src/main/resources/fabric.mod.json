@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "omninet",
+  "version": "${version}",
+  "name": "OmniNet",
+  "description": "Brings the Devices Mod's GitWeb browser back to life: reads the OmniNet web ring first, rescues the classic GitWeb sites from the old archives, and shows a proper page when a site doesn't exist.",
+  "authors": ["Scouted444"],
+  "contact": {
+    "homepage": "https://github.com/Scouted444/OmniNet",
+    "sources": "https://github.com/Scouted444/OmniNet",
+    "issues": "https://github.com/Scouted444/OmniNet/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/omninet/icon.png",
+  "environment": "client",
+  "mixins": ["omninet.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "java": ">=17",
+    "devices": "*"
+  }
+}

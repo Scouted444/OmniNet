@@ -3,9 +3,22 @@
 **The web ring for GitWeb**, the web browser on the [Devices Mod](https://modrinth.com/mod/devices-mod) laptop in
 Minecraft. Every site here is a small page you can visit in game, and they all link together in a ring.
 
-> GitWeb reads OmniNet when [Motorworks](https://github.com/Scouted444/motorworks) is installed alongside the Devices
-> Mod (Fabric, 1.20.1). Anything OmniNet doesn't have falls back to the classic GitWeb archives, so old sites like
-> `mine.craft` and `potion.wiki` still work.
+## Get the mod
+
+GitWeb reads OmniNet when the tiny **OmniNet mod** is installed next to the Devices Mod (Fabric, Minecraft 1.20.1).
+Download it from [Releases](https://github.com/Scouted444/OmniNet/releases/latest) and put it in `.minecraft/mods`.
+It's client-side only, needs no Fabric API, and is about 15 KB.
+
+What it does:
+
+- **Reads OmniNet first**, so the homepage, directory, web ring and every `.omni` site work.
+- **Rescues the classic sites**: anything OmniNet doesn't have is loaded from whichever old GitWeb archive still has it
+  (MrCrayfish's, Ultreon's or Jab125's), so `mine.craft`, `minenews.web`, `potion.wiki` and the rest work again.
+- **Shows a proper "Site not found" page** instead of the raw text "404: Not Found".
+- **Can point somewhere else**: change `network` in `config/omninet.json` to read a different GitHub repo laid out
+  like this one.
+
+The mod's code is in [`mod/`](mod).
 
 ## Visiting
 
