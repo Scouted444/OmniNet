@@ -1,0 +1,23 @@
+#header
+text=&f&lEvery module
+scale=3
+padding=8
+
+#navigation
+item-link-1=start.omni
+item-label-1=Back
+item-icon-1=ARROW_LEFT
+
+#paragraph
+text=&e#header&r - big text. text= (needed), scale= 1 to 3, align= left/center/right, padding=\n&e#paragraph&r - normal text. text= (needed), padding=, image= a picture URL beside it\n&e#banner&r - a picture across the top. image= (needed), text=\n&e#navigation&r - a bar of buttons, up to 9: item-link-1=, item-label-1=, item-icon-1=, color=\n&e#divider&r - a coloured line. size= (needed), color=\n&e#footer&r - title=, sub-title=, home-page= (all needed), color=\n&e#redirect&r - sends visitors to another page. url= (needed)\n&e#crafting&r - a crafting grid. slot-1= to slot-9= and slot-result=, each like {id:"minecraft:stone",Count:1b}\n&e#furnace&r, &e#brewing&r, &e#anvil&r, &e#loom&r - other recipe grids\n&e#applink&r - a button that opens a laptop app. app= (needed), text=\n&e#download&r - a file to save to the laptop. file-app=, file-data= (needed)
+padding=10
+
+#paragraph
+text=Colours are numbers: white is -1, black is -16777216. Pictures must be on &ei.imgur.com&r or this GitHub repo.
+padding=10
+
+#footer
+title=OmniNet
+sub-title=Make a Site
+home-page=welcome.official
+color=-15132391

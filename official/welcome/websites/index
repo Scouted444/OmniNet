@@ -1,0 +1,90 @@
+#banner
+image=https://i.imgur.com/tC7ZKpE.png
+text=&f&lAll Websites
+
+#navigation
+item-link-1=welcome.official
+item-label-1=Home
+item-icon-1=HOME
+item-link-2=welcome.official/websites
+item-label-2=All Websites
+item-icon-2=CONTACTS
+item-link-3=ring.omni
+item-label-3=Web Ring
+item-icon-3=COMMUNITY
+item-link-4=start.omni
+item-label-4=Make a Site
+item-icon-4=EDIT
+
+#paragraph
+text=Every site on &b&lOmniNet&r, plus the classic GitWeb sites that still exist. 2 OmniNet sites, updated 2026-12-12.
+padding=10
+
+#header
+text=&f&lOmniNet
+scale=2
+align=left
+padding=10
+
+#paragraph
+text=&eMake a Site&r - &7start.omni&r - How to put your own site on OmniNet\n&eMotorworks&r - &7motorworks.app&r - Cars, radio and CDs for Minecraft
+padding=10
+
+#navigation
+color=-15584170
+item-link-1=start.omni
+item-label-1=Make a Site
+item-icon-1=EDIT
+item-link-2=motorworks.app
+item-label-2=Motorworks
+item-icon-2=MAP
+
+#header
+text=&f&lClassic GitWeb
+scale=2
+align=left
+padding=10
+
+#paragraph
+text=Sites from the original GitWeb, rescued from the old archives.
+padding=10
+
+#navigation
+item-link-1=thegreatwiki.official
+item-label-1=The Great Wiki
+item-icon-1=BOOK_OPEN
+item-link-2=submit.official
+item-label-2=Submit Website
+item-icon-2=EDIT
+item-link-3=endermail.official
+item-label-3=Endermail
+item-icon-3=MAIL
+item-link-4=mine.craft
+item-label-4=Mine.craft
+item-icon-4=SHOP
+item-link-5=supermarioworld.craft
+item-label-5=Super Mario World
+item-icon-5=GAME_CONTROLLER
+item-link-6=craysadventure.craft
+item-label-6=Adventora de Creya
+item-icon-6=MAP
+item-link-7=minenews.web
+item-label-7=MineNews
+item-icon-7=INFO
+item-link-8=potion.wiki
+item-label-8=PotionWiki
+item-icon-8=LIGHT_BULB_ON
+item-link-9=modelcreator.app
+item-label-9=Model Creator
+item-icon-9=WRENCH
+
+#navigation
+item-link-1=websites.test
+item-label-1=Test Index
+item-icon-1=CONTACTS
+
+#footer
+title=OmniNet
+sub-title=The GitWeb web ring
+home-page=welcome.official
+color=-15132391
