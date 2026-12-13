@@ -133,7 +133,7 @@ def link_ok(target, own):
 
 
 def check(pages, generated):
-    own = {address_of(p) for p in pages} | {address_of(p) for p in generated}
+    own = {address_of(p) for p in pages} | {address_of(p) for p in generated if p.endswith("index")}
     for p in pages:
         where = p.replace(os.sep, "/")
         text = open(os.path.join(ROOT, p), encoding="utf-8").read()
