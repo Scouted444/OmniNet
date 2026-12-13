@@ -175,6 +175,11 @@ public final class OmniNet {
         return all;
     }
 
+    /** Downloads a file from the OmniNet repo (like sites.json); {@code done} gets null if it can't be fetched. */
+    public static void fetchFile(String rel, Consumer<String> done) {
+        CompletableFuture.runAsync(() -> done.accept(get(network() + rel)));
+    }
+
     private static String get(String url) {
         try {
             if (http == null) {

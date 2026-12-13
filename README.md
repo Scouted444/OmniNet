@@ -8,7 +8,7 @@ sites live now, and the small OmniNet mod makes GitWeb read them.
 
 GitWeb reads OmniNet when the tiny **OmniNet mod** is installed next to the Devices Mod (Fabric, Minecraft 1.20.1).
 Download it from [Releases](https://github.com/Scouted444/OmniNet/releases/latest) and put it in `.minecraft/mods`.
-It's client-side only, needs no Fabric API, and is about 15 KB.
+It needs no Fabric API and is tiny.
 
 What it does:
 
@@ -18,6 +18,20 @@ What it does:
 - **Shows a proper "Site not found" page** instead of the raw text "404: Not Found".
 - **Can point somewhere else**: change `network` in `config/omninet.json` to read a different GitHub repo laid out
   like this one.
+
+### New laptop apps
+
+The mod also adds five apps to every Devices Mod laptop:
+
+| App | What it does |
+|---|---|
+| **OmniNet Explorer** | Every GitWeb site in a list (read live from [`sites.json`](sites.json)), with the page right beside it. Random and Home buttons. |
+| **Site Builder** | Write a GitWeb page on the left and watch it appear on the right as you type. It checks the page like the checker here does, has starter templates, and **Copy page** puts it on your clipboard ready to paste into `omni/yourname/index`. |
+| **World Clock** | The in-game time and day, the moon phase, the weather, whether you can sleep yet, and the real time. |
+| **Calculator** | + − × ÷ and brackets. Handy for stacks: `64*27`. |
+| **Coordinates** | Where you are, which way you face, your biome and chunk, and waypoints that tell you how far away they are and which way to turn. |
+
+For multiplayer, install the mod on the server too so it lists the apps; GitWeb itself only needs it on your side.
 
 The mod's code is in [`mod/`](mod).
 

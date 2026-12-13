@@ -1,0 +1,10 @@
+{
+    "schemaVersion": 2,
+    "name": "World Clock",
+    "authors": [
+        "Scouted444"
+    ],
+    "description": "The time and day in your world, the moon phase, the weather, and whether you can sleep yet.",
+    "version": "1.0",
+    "screenshots": []
+}

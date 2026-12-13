@@ -1,0 +1,10 @@
+{
+    "schemaVersion": 2,
+    "name": "Site Builder",
+    "authors": [
+        "Scouted444"
+    ],
+    "description": "Write a GitWeb page and watch it appear as you type. Checks it for mistakes and copies it ready for your OmniNet site.",
+    "version": "1.0",
+    "screenshots": []
+}

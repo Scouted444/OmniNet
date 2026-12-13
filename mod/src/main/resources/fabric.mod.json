@@ -3,8 +3,10 @@
   "id": "omninet",
   "version": "${version}",
   "name": "OmniNet",
-  "description": "Brings the Devices Mod's GitWeb browser back to life: reads its sites from OmniNet, rescues the classic GitWeb sites from the old archives, and shows a proper page when a site doesn't exist.",
-  "authors": ["Scouted444"],
+  "description": "Brings the Devices Mod's GitWeb browser back to life (it reads its sites from OmniNet, rescues the classic GitWeb sites and shows a proper page when a site doesn't exist) and adds new laptop apps: OmniNet Explorer, Site Builder, World Clock, Calculator and Coordinates.",
+  "authors": [
+    "Scouted444"
+  ],
   "contact": {
     "homepage": "https://github.com/Scouted444/OmniNet",
     "sources": "https://github.com/Scouted444/OmniNet",
@@ -12,11 +14,18 @@
   },
   "license": "MIT",
   "icon": "assets/omninet/icon.png",
-  "environment": "client",
-  "mixins": ["omninet.mixins.json"],
+  "environment": "*",
+  "mixins": [
+    "omninet.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.14.21",
     "java": ">=17",
     "devices": "*"
+  },
+  "entrypoints": {
+    "devices:application_registration": [
+      "com.omninet.apps.OmniNetApps"
+    ]
   }
 }

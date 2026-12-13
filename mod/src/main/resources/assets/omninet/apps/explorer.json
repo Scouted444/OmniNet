@@ -1,0 +1,10 @@
+{
+    "schemaVersion": 2,
+    "name": "OmniNet Explorer",
+    "authors": [
+        "Scouted444"
+    ],
+    "description": "Every GitWeb site in one list, with the page right next to it. The list comes straight from OmniNet.",
+    "version": "1.0",
+    "screenshots": []
+}

@@ -1,0 +1,10 @@
+{
+    "schemaVersion": 2,
+    "name": "Coordinates",
+    "authors": [
+        "Scouted444"
+    ],
+    "description": "Where you are, which way you face and your biome, plus waypoints that point you back home.",
+    "version": "1.0",
+    "screenshots": []
+}

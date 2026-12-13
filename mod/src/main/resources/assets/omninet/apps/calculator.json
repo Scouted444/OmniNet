@@ -1,0 +1,10 @@
+{
+    "schemaVersion": 2,
+    "name": "Calculator",
+    "authors": [
+        "Scouted444"
+    ],
+    "description": "Add, subtract, multiply and divide, with brackets. Handy for working out stacks: 64*27.",
+    "version": "1.0",
+    "screenshots": []
+}
