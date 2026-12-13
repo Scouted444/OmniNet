@@ -8,15 +8,12 @@ What it does:
   * Checks every `index` page the way GitWeb (Devices Mod 0.8.4) reads it: known modules, required fields, every line
     inside a module written as key=value, valid navigation icons, and links that go somewhere.
   * Builds the "All Websites" directory (welcome.official/websites) from every site that has a site.json.
-  * Builds the web ring: ring.omni lists the members, and ring.omni/next/<id>, ring.omni/prev/<id> and
-    ring.omni/random send visitors around the ring.
 
 Pages live where GitWeb looks for them: the address  name.ending/sub/page  is the file  ending/name/sub/page/index.
 """
 import datetime
 import json
 import os
-import random
 import re
 import sys
 
@@ -179,7 +176,7 @@ def check(pages, generated):
 
 
 def sites():
-    """Every site with a site.json, as dicts with address, id and the site.json fields."""
+    """Every site with a site.json, as dicts with its address and the site.json fields."""
     out = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         rel = os.path.relpath(dirpath, ROOT)
@@ -193,11 +190,9 @@ def sites():
             continue
         ext, dom = rel.split(os.sep)
         meta["address"] = f"{dom}.{ext}"
-        meta["id"] = f"{dom}-{ext}"
         meta.setdefault("title", dom)
         meta.setdefault("description", "")
         meta.setdefault("icon", "EARTH")
-        meta.setdefault("ring", ext == "omni")
         if meta["icon"] not in ICONS:
             errors.append(f"{where}: '{meta['icon']}' isn't a GitWeb icon")
         if not os.path.isfile(os.path.join(dirpath, "index")):
@@ -213,17 +208,14 @@ item-icon-1=HOME
 item-link-2=welcome.official/websites
 item-label-2=All Websites
 item-icon-2=CONTACTS
-item-link-3=ring.omni
-item-label-3=Web Ring
-item-icon-3=COMMUNITY
-item-link-4=start.omni
-item-label-4=Make a Site
-item-icon-4=EDIT
+item-link-3=start.omni
+item-label-3=Make a Site
+item-icon-3=EDIT
 """
 
 FOOTER = """#footer
 title=OmniNet
-sub-title=The GitWeb web ring
+sub-title=GitWeb, working again
 home-page=welcome.official
 color=-15132391
 """
@@ -243,7 +235,6 @@ def nav_bars(entries, color=None):
 def build(site_list):
     files = {}
     now = datetime.date.today().isoformat()
-    ring = [s for s in site_list if s["ring"]]
 
     # ---- All Websites directory
     d = ["#banner\nimage=https://i.imgur.com/tC7ZKpE.png\ntext=&f&lAll Websites\n", NAV_HOME,
@@ -260,23 +251,6 @@ def build(site_list):
     files[os.path.join("official", "welcome", "websites", "index")] = "\n".join(d)
     files[os.path.join("official", "index", "index")] = "#redirect\nurl=welcome.official/websites\n"
 
-    # ---- Web ring
-    r = ["#banner\nimage=https://i.imgur.com/rIzqukr.png\ntext=&f&lThe OmniNet Ring\n", NAV_HOME,
-         "#paragraph\ntext=A web ring is a loop of sites that link to each other. Every member has &eNext&r and &ePrevious&r buttons that take you around the ring, so you can surf from site to site.\npadding=10\n"]
-    if ring:
-        r.append(f"#navigation\nitem-link-1=ring.omni/random\nitem-label-1=Random site\nitem-icon-1=RELOAD\nitem-link-2={ring[0]['address']}\nitem-label-2=Start at the beginning\nitem-icon-2=PLAY\n")
-        r.append(f"#header\ntext=&f&lMembers ({len(ring)})\nscale=2\nalign=left\npadding=10\n")
-        r.append(nav_bars([(s["address"], s["title"], s["icon"]) for s in ring], "-15584170"))
-    r.append("#header\ntext=&f&lJoin the ring\nscale=2\nalign=left\npadding=10\n")
-    r.append("#paragraph\ntext=Give your site a site.json with &e\"ring\": true&r (every &e.omni&r site is in it automatically) and put this on your page, with your own address in place of &ename-ending&r:\\n\\n&7#navigation\\nitem-link-1=ring.omni/prev/name-ending\\nitem-label-1=Previous\\nitem-icon-1=ARROW_LEFT\\nitem-link-2=ring.omni\\nitem-label-2=OmniNet Ring\\nitem-icon-2=COMMUNITY\\nitem-link-3=ring.omni/next/name-ending\\nitem-label-3=Next\\nitem-icon-3=ARROW_RIGHT\npadding=10\n")
-    r.append(FOOTER)
-    files[os.path.join("omni", "ring", "index")] = "\n".join(r)
-    for i, s in enumerate(ring):
-        nxt, prv = ring[(i + 1) % len(ring)], ring[(i - 1) % len(ring)]
-        files[os.path.join("omni", "ring", "next", s["id"], "index")] = f"#redirect\nurl={nxt['address']}\n"
-        files[os.path.join("omni", "ring", "prev", s["id"], "index")] = f"#redirect\nurl={prv['address']}\n"
-    pick = random.Random(now).choice(ring)["address"] if ring else "welcome.official"
-    files[os.path.join("omni", "ring", "random", "index")] = f"#redirect\nurl={pick}\n"
     return files
 
 
@@ -284,15 +258,6 @@ def main():
     check_only = "--check" in sys.argv
     site_list = sites()
     generated = build(site_list)
-    # stale ring redirects for sites that left the ring
-    for kind in ("next", "prev"):
-        base = os.path.join(ROOT, "omni", "ring", kind)
-        if os.path.isdir(base):
-            for sid in os.listdir(base):
-                rel = os.path.join("omni", "ring", kind, sid, "index")
-                if rel not in generated and not check_only:
-                    os.remove(os.path.join(ROOT, rel))
-                    os.rmdir(os.path.join(base, sid))
     if not check_only:
         for rel, text in generated.items():
             full = os.path.join(ROOT, rel)
@@ -308,8 +273,7 @@ def main():
         print("ERROR:", e)
         if os.environ.get("GITHUB_ACTIONS"):
             print(f"::error::{e}")
-    print(f"{len(pages)} pages, {len(site_list)} sites, {sum(1 for s in site_list if s['ring'])} in the ring: "
-          f"{len(errors)} errors, {len(warnings)} warnings")
+    print(f"{len(pages)} pages, {len(site_list)} sites: {len(errors)} errors, {len(warnings)} warnings")
     sys.exit(1 if errors else 0)
 
 

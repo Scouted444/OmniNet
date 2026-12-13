@@ -9,15 +9,12 @@ item-icon-1=HOME
 item-link-2=welcome.official/websites
 item-label-2=All Websites
 item-icon-2=CONTACTS
-item-link-3=ring.omni
-item-label-3=Web Ring
-item-icon-3=COMMUNITY
-item-link-4=start.omni
-item-label-4=Make a Site
-item-icon-4=EDIT
+item-link-3=start.omni
+item-label-3=Make a Site
+item-icon-3=EDIT
 
 #paragraph
-text=Welcome to &b&lOmniNet&r, the web ring for the laptop's GitWeb browser. Every site here is a small page made by players, and they all link together in a ring so you can surf from one to the next.
+text=Welcome to &b&lGitWeb&r, the laptop's web browser, working again thanks to &b&lOmniNet&r. The old GitWeb servers shut down years ago; OmniNet brings the classic sites back and gives new sites somewhere to live.
 padding=10
 
 #header
@@ -27,18 +24,15 @@ align=left
 padding=10
 
 #navigation
-item-link-1=ring.omni/random
-item-label-1=Random site
-item-icon-1=RELOAD
-item-link-2=welcome.official/websites
-item-label-2=Every site
-item-icon-2=EARTH
-item-link-3=motorworks.app
-item-label-3=Motorworks
-item-icon-3=MAP
-item-link-4=start.omni
-item-label-4=Make your own
-item-icon-4=EDIT
+item-link-1=welcome.official/websites
+item-label-1=Every site
+item-icon-1=EARTH
+item-link-2=motorworks.app
+item-label-2=Motorworks
+item-icon-2=MAP
+item-link-3=start.omni
+item-label-3=Make your own
+item-icon-3=EDIT
 
 #header
 text=&f&lGetting around
@@ -47,7 +41,7 @@ align=left
 padding=10
 
 #paragraph
-text=Type an address in the bar at the top and press Enter. OmniNet sites end in &e.omni&r, like &estart.omni&r. The classic GitWeb sites still work too: try &emine.craft&r, &eminenews.web&r or &epotion.wiki&r.
+text=Type an address in the bar at the top and press Enter. Try the classic sites like &emine.craft&r, &eminenews.web&r or &epotion.wiki&r, or new ones ending in &e.omni&r, like &estart.omni&r.
 padding=10
 
 #header
@@ -74,11 +68,11 @@ item-label-5=PotionWiki
 item-icon-5=LIGHT_BULB_ON
 
 #paragraph
-text=&7GitWeb was made by MrCrayfish for the Device Mod and kept alive by the Ultreon team and Jab125. OmniNet is run by Scouted444 and works with Motorworks installed.
+text=&7GitWeb was made by MrCrayfish for the Device Mod and kept alive by the Ultreon team and Jab125. OmniNet is run by Scouted444.
 padding=10
 
 #footer
 title=OmniNet
-sub-title=The GitWeb web ring
+sub-title=GitWeb, working again
 home-page=welcome.official
 color=-15132391

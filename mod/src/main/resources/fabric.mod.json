@@ -3,7 +3,7 @@
   "id": "omninet",
   "version": "${version}",
   "name": "OmniNet",
-  "description": "Brings the Devices Mod's GitWeb browser back to life: reads the OmniNet web ring first, rescues the classic GitWeb sites from the old archives, and shows a proper page when a site doesn't exist.",
+  "description": "Brings the Devices Mod's GitWeb browser back to life: reads its sites from OmniNet, rescues the classic GitWeb sites from the old archives, and shows a proper page when a site doesn't exist.",
   "authors": ["Scouted444"],
   "contact": {
     "homepage": "https://github.com/Scouted444/OmniNet",

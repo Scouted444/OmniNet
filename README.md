@@ -1,7 +1,8 @@
 # 🌐 OmniNet
 
-**The web ring for GitWeb**, the web browser on the [Devices Mod](https://modrinth.com/mod/devices-mod) laptop in
-Minecraft. Every site here is a small page you can visit in game, and they all link together in a ring.
+**GitWeb, working again.** GitWeb is the web browser on the [Devices Mod](https://modrinth.com/mod/devices-mod)
+laptop in Minecraft. Its old servers shut down, so it stopped working. OmniNet brings it back: this repo is where its
+sites live now, and the small OmniNet mod makes GitWeb read them.
 
 ## Get the mod
 
@@ -11,7 +12,7 @@ It's client-side only, needs no Fabric API, and is about 15 KB.
 
 What it does:
 
-- **Reads OmniNet first**, so the homepage, directory, web ring and every `.omni` site work.
+- **Reads OmniNet first**, so the homepage, the All Websites directory and every `.omni` site work.
 - **Rescues the classic sites**: anything OmniNet doesn't have is loaded from whichever old GitWeb archive still has it
   (MrCrayfish's, Ultreon's or Jab125's), so `mine.craft`, `minenews.web`, `potion.wiki` and the rest work again.
 - **Shows a proper "Site not found" page** instead of the raw text "404: Not Found".
@@ -28,7 +29,6 @@ Open **GitWeb** on a laptop. The homepage is OmniNet. Type an address and press 
 |---|---|
 | `welcome.official` | The OmniNet homepage |
 | `welcome.official/websites` | Every site (built automatically) |
-| `ring.omni` | The web ring: members, random site |
 | `start.omni` | How to make a site, readable in game |
 | `motorworks.app` | Motorworks cars, radio, CDs and recipes |
 
@@ -37,10 +37,10 @@ Open **GitWeb** on a laptop. The homepage is OmniNet. Type an address and press 
 1. Copy [`_template`](_template) to `omni/yourname` (lowercase letters, numbers and `-` only).
 2. Edit `omni/yourname/site.json`:
    ```json
-   { "title": "My Site", "description": "One line about it", "icon": "HOME", "ring": true }
+   { "title": "My Site", "description": "One line about it", "icon": "HOME" }
    ```
-3. Edit `omni/yourname/index`. That's your page. In the ring bar, change `CHANGE-ME-omni` to `yourname-omni`.
-4. Push. The checker runs, rebuilds the directory and ring, and a few minutes later `yourname.omni` works in game.
+3. Edit `omni/yourname/index`. That's your page.
+4. Push. The checker runs, adds your site to the directory, and a few minutes later `yourname.omni` works in game.
 
 More pages: `omni/yourname/about/index` is the address `yourname.omni/about`.
 
@@ -91,7 +91,7 @@ item-icon-1=HOME
 ## The checker
 
 `python3 tools/omninet.py` checks every page the way GitWeb reads it, and rebuilds the generated pages:
-`welcome.official/websites`, `index.official` and everything under `ring.omni`. Don't edit those by hand.
+`welcome.official/websites` and `index.official`. Don't edit those by hand.
 `--check` only checks. GitHub Actions runs it on every push and commits the rebuilt pages.
 
 ## Credits

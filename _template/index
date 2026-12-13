@@ -2,21 +2,6 @@
 image=https://i.imgur.com/rIzqukr.png
 text=&f&lMy Site
 
-#navigation
-color=-15584170
-item-link-1=ring.omni/prev/CHANGE-ME-omni
-item-label-1=Previous
-item-icon-1=ARROW_LEFT
-item-link-2=ring.omni
-item-label-2=OmniNet Ring
-item-icon-2=COMMUNITY
-item-link-3=ring.omni/random
-item-label-3=Random
-item-icon-3=RELOAD
-item-link-4=ring.omni/next/CHANGE-ME-omni
-item-label-4=Next
-item-icon-4=ARROW_RIGHT
-
 #paragraph
 text=Hi! This is my OmniNet site. Change this text to say anything you like.\n\nA new line is written as \\n, and &&e colour codes&r work too.
 padding=10

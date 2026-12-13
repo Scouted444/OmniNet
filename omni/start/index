@@ -3,21 +3,6 @@ text=&f&lMake your own site
 scale=3
 padding=8
 
-#navigation
-color=-15584170
-item-link-1=ring.omni/prev/start-omni
-item-label-1=Previous
-item-icon-1=ARROW_LEFT
-item-link-2=ring.omni
-item-label-2=OmniNet Ring
-item-icon-2=COMMUNITY
-item-link-3=ring.omni/random
-item-label-3=Random
-item-icon-3=RELOAD
-item-link-4=ring.omni/next/start-omni
-item-label-4=Next
-item-icon-4=ARROW_RIGHT
-
 #paragraph
 text=Every OmniNet site is a folder in the &eScouted444/OmniNet&r repo on GitHub. The address &ename.omni&r is the folder &eomni/name&r, and the page itself is a text file called &eindex&r inside it.
 padding=10
@@ -29,7 +14,7 @@ align=left
 padding=10
 
 #paragraph
-text=1. Copy the &e_template&r folder to &eomni/yourname&r.\n2. Edit &esite.json&r: your site's title, a one-line description and an icon.\n3. Edit &eindex&r: that's your page.\n4. Push it to GitHub. A few minutes later, type &eyourname.omni&r into GitWeb.\n\nYour site joins the ring and the All Websites page by itself.
+text=1. Copy the &e_template&r folder to &eomni/yourname&r.\n2. Edit &esite.json&r: your site's title, a one-line description and an icon.\n3. Edit &eindex&r: that's your page.\n4. Push it to GitHub. A few minutes later, type &eyourname.omni&r into GitWeb.\n\nYour site shows up on the All Websites page by itself.
 padding=10
 
 #header

@@ -26,15 +26,15 @@ import java.util.regex.Pattern;
  * MrCrayfish's GitHub archive, which the current site list doesn't point at, some Ultreon/Jab125 servers are gone,
  * and GitWeb shows a raw "404: Not Found" when a page is missing.
  *
- * OmniNet fixes that on the client. Every address is looked up on OmniNet first (Scouted444/OmniNet, a web ring
- * anyone can add sites to), then in the archive that still has the classic sites, then in every other archive, and
+ * OmniNet fixes that on the client. Every address is looked up on OmniNet first (Scouted444/OmniNet, where GitWeb's
+ * sites live now), then in the archive that still has the classic sites, then in every other archive, and
  * if nothing has the page, GitWeb shows a proper "site not found" page.
  *
  * The network can be changed in config/omninet.json, e.g. to point GitWeb at a server's own site repo.
  */
 @Environment(EnvType.CLIENT)
 public final class OmniNet {
-    /** OmniNet: the web ring GitWeb reads first (homepage, directory, .omni sites, motorworks.app). */
+    /** OmniNet: where GitWeb's sites live now (homepage, directory, .omni sites, motorworks.app). */
     public static final String OMNINET = "https://raw.githubusercontent.com/Scouted444/OmniNet/main/";
     public static final String ULTREON = "https://raw.githubusercontent.com/Ultreon/gitweb-sites/main/";
     public static final String CRAYFISH = "https://raw.githubusercontent.com/MrCrayfish/GitWeb-Sites/master/";

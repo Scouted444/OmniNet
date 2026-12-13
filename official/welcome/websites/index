@@ -9,15 +9,12 @@ item-icon-1=HOME
 item-link-2=welcome.official/websites
 item-label-2=All Websites
 item-icon-2=CONTACTS
-item-link-3=ring.omni
-item-label-3=Web Ring
-item-icon-3=COMMUNITY
-item-link-4=start.omni
-item-label-4=Make a Site
-item-icon-4=EDIT
+item-link-3=start.omni
+item-label-3=Make a Site
+item-icon-3=EDIT
 
 #paragraph
-text=Every site on &b&lOmniNet&r, plus the classic GitWeb sites that still exist. 2 OmniNet sites, updated 2026-12-13.
+text=Every site on &b&lOmniNet&r, plus the classic GitWeb sites that still exist. 2 OmniNet sites, updated 2026-12-12.
 padding=10
 
 #header
@@ -85,6 +82,6 @@ item-icon-1=CONTACTS
 
 #footer
 title=OmniNet
-sub-title=The GitWeb web ring
+sub-title=GitWeb, working again
 home-page=welcome.official
 color=-15132391
